@@ -1,0 +1,22 @@
+# Node dependencies
+client/node_modules/
+client/dist/
+client/.env
+
+# Java target and build files
+neuro/target/
+neuro/.mvn/
+neuro/mvnw
+neuro/mvnw.cmd
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+*.log
+
+# Databases
+neuro/neurodb.mv.db
+neuro/neurodb.trace.db
+*.db
